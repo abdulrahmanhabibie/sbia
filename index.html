@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saung Belajar Imam Ahmad (SBIA) — Mengenal Agama dan Rabb Nya</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            arabic: ['"Amiri"', 'serif'],
+          },
+          colors: {
+            sbia: {
+              navy: '#0f294a',
+              blue: '#1e40af',
+              gold: '#d97706',
+              amber: '#f59e0b',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+  <!-- HEADER & 9 MENU -->
+  <header class="sticky top-0 z-30 bg-white border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <a href="#beranda" class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-xl bg-sbia-navy flex items-center justify-center text-amber-400">
+          <svg viewBox="0 0 64 64" class="w-7 h-7" fill="none">
+            <path d="M32 6L10 15V31C10 45.5 19.4 58.2 32 62C44.6 58.2 54 45.5 54 31V15L32 6Z" stroke="currentColor" stroke-width="4" fill="rgba(245,158,11,0.15)"/>
+            <path d="M21 26L32 21L43 26V41L32 46L21 41V26Z" stroke="#ffffff" stroke-width="2.5"/>
+          </svg>
+        </div>
+        <div>
+          <div id="ui-site-name" class="font-extrabold text-sbia-navy text-base sm:text-lg leading-tight">Saung Belajar Imam Ahmad</div>
+          <div id="ui-tagline" class="text-xs font-semibold text-amber-600">Mengenal Agama dan Rabb Nya</div>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-1 text-xs font-bold text-slate-700">
+        <a href="#beranda" class="px-2.5 py-2 rounded-lg hover:bg-slate-100">Beranda</a>
+        <a href="#tentang" class="px-2.5 py-2 rounded-lg hover:bg-slate-100">Tentang Kami</a>
+        <a href="#program" class="px-2.5 py-2 rounded-lg hover:bg-slate-100">Program Belajar</a>
+        <a href="#pendaftaran" class="px-2.5 py-2 rounded-lg hover:bg-slate-100">Pendaftaran Santri Baru</a>
+        <a href="#galeri" class="px-2.5 py-2 rounded-lg hover:bg-slate-100">Galeri SBIA</a>
+        <a href="#hubungi" class="px-2.5 py-2 rounded-lg hover:bg-slate-100">Hubungi Kami</a>
+        <a href="#medsos" class="px-2.5 py-2 rounded-lg hover:bg-slate-100">Media Sosial</a>
+        <a href="#nasihat" class="px-2.5 py-2 rounded-lg hover:bg-slate-100">Nasihat</a>
+        <a href="#murojaah" class="px-3 py-2 rounded-lg bg-sbia-navy text-white hover:bg-sbia-blue">Murojaah Ilmu</a>
+      </nav>
+
+      <button onclick="openAdminModal()" class="px-3 py-2 rounded-lg bg-amber-100 text-amber-900 hover:bg-amber-200 text-xs font-bold">
+        Admin
+      </button>
+    </div>
+  </header>
+
+  <!-- 1. BERANDA -->
+  <section id="beranda" class="bg-sbia-navy text-white py-16 px-4">
+    <div class="max-w-5xl mx-auto text-center space-y-4">
+      <div class="text-xs uppercase tracking-widest text-amber-400 font-bold">sbia.or.id</div>
+      <h1 id="hero-title" class="text-3xl sm:text-5xl font-extrabold">Saung Belajar Imam Ahmad</h1>
+      <p id="hero-tagline" class="text-lg sm:text-xl text-amber-300 font-semibold">"Mengenal Agama dan Rabb Nya"</p>
+      <p class="text-slate-300 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed">
+        Lembaga pendidikan Islam untuk membina santri dan masyarakat dalam mengenal agama, Al-Qur'an, serta bahasa Arab (Nahwu & Shorof).
+      </p>
+      <div class="pt-4 flex flex-wrap justify-center gap-3">
+        <a href="#pendaftaran" class="px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-sbia-navy font-bold text-sm">Pendaftaran Santri Baru</a>
+        <a href="#murojaah" class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-sm">Murojaah Ilmu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. TENTANG KAMI -->
+  <section id="tentang" class="py-14 px-4 bg-white border-b">
+    <div class="max-w-5xl mx-auto space-y-4">
+      <h2 class="text-2xl font-extrabold text-sbia-navy">Tentang Kami</h2>
+      <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+        <strong>Saung Belajar Imam Ahmad (SBIA)</strong> hadir sebagai sarana belajar agama Islam yang terarah, memudahkan peserta mengenal Rabb-Nya, memahami pokok-pokok agama, serta berlatih kaidah bahasa Arab seperti Nahwu dan Shorof melalui Kitab Mukhtasor.
+      </p>
+    </div>
+  </section>
+
+  <!-- 3. PROGRAM BELAJAR -->
+  <section id="program" class="py-14 px-4 bg-slate-50 border-b">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-extrabold text-sbia-navy mb-6">Program Belajar</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-white p-5 rounded-xl border border-slate-200">
+          <h3 class="font-bold text-sbia-navy">Tahsin & Iqra</h3>
+          <p class="text-xs text-slate-600 mt-1.5">Bimbingan membaca huruf hijaiyah dan tajwid dasar.</p>
+        </div>
+        <div class="bg-white p-5 rounded-xl border border-slate-200">
+          <h3 class="font-bold text-sbia-navy">Tahfidz Juz 30</h3>
+          <p class="text-xs text-slate-600 mt-1.5">Hafalan surat-surat pilihan dan murojaah rutin.</p>
+        </div>
+        <div class="bg-white p-5 rounded-xl border border-slate-200">
+          <h3 class="font-bold text-sbia-navy">Nahwu & Shorof</h3>
+          <p class="text-xs text-slate-600 mt-1.5">Kajian dasar tata bahasa Arab menggunakan Kitab Mukhtasor.</p>
+        </div>
+        <div class="bg-white p-5 rounded-xl border border-slate-200">
+          <h3 class="font-bold text-sbia-navy">Aqidah & Adab</h3>
+          <p class="text-xs text-slate-600 mt-1.5">Mengenal Allah, agama Islam, dan adab penuntut ilmu.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PENDAFTARAN SANTRI BARU -->
+  <section id="pendaftaran" class="py-14 px-4 bg-white border-b">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-2xl font-extrabold text-sbia-navy mb-2">Pendaftaran Santri Baru</h2>
+      <p class="text-slate-600 text-sm mb-6">Isi data berikut untuk mendaftar melalui WhatsApp resmi SBIA.</p>
+      <form onsubmit="kirimPSB(event)" class="bg-slate-50 p-6 rounded-xl border border-slate-200 space-y-4">
+        <div class="grid sm:grid-cols-2 gap-4">
+          <input id="psb-nama" type="text" required placeholder="Nama Calon Santri" class="px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm bg-white" />
+          <input id="psb-usia" type="text" required placeholder="Usia / Kelas" class="px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm bg-white" />
+        </div>
+        <select id="psb-kelas" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm bg-white">
+          <option value="Tahsin & Iqra">Tahsin & Iqra</option>
+          <option value="Tahfidz Juz 30">Tahfidz Juz 30</option>
+          <option value="Nahwu & Shorof (Kitab Mukhtasor)">Nahwu & Shorof (Kitab Mukhtasor)</option>
+          <option value="Aqidah & Adab">Aqidah & Adab</option>
+        </select>
+        <button type="submit" class="px-5 py-3 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm">
+          Daftar via WhatsApp
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- 5. GALERI SBIA -->
+  <section id="galeri" class="py-14 px-4 bg-slate-50 border-b">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-extrabold text-sbia-navy mb-6">Galeri SBIA</h2>
+      <div class="grid sm:grid-cols-3 gap-4">
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&w=600&q=80" alt="Kegiatan Belajar" class="h-44 w-full object-cover" />
+          <div class="p-3 text-xs font-semibold text-slate-700">Kegiatan Belajar Mengaji & Murojaah</div>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1585036156171-384164a8c675?auto=format&fit=crop&w=600&q=80" alt="Kajian Kitab" class="h-44 w-full object-cover" />
+          <div class="p-3 text-xs font-semibold text-slate-700">Kajian Bahasa Arab & Kitab Mukhtasor</div>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1519817650390-64a93db51149?auto=format&fit=crop&w=600&q=80" alt="Evaluasi Santri" class="h-44 w-full object-cover" />
+          <div class="p-3 text-xs font-semibold text-slate-700">Evaluasi & Latihan Soal Santri</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. HUBUNGI KAMI & 7. MEDIA SOSIAL -->
+  <section id="hubungi" class="py-14 px-4 bg-white border-b">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-8">
+      <div class="space-y-2">
+        <h2 class="text-2xl font-extrabold text-sbia-navy">Hubungi Kami</h2>
+        <p class="text-sm text-slate-700"><strong>Email:</strong> <span id="ui-email">saungbelajarimamahmad@gmail.com</span></p>
+        <p class="text-sm text-slate-700"><strong>WhatsApp:</strong> <a id="ui-wa-link" href="https://wa.me/628138341293" target="_blank" class="text-emerald-700 font-bold hover:underline">08138341293</a></p>
+        <p class="text-sm text-slate-700"><strong>Lokasi:</strong> <span id="ui-alamat">Saung Belajar Imam Ahmad (SBIA)</span> — <a id="ui-maps-link" href="https://maps.google.com" target="_blank" class="text-blue-700 font-semibold hover:underline">Google Maps</a></p>
+      </div>
+      <div id="medsos" class="space-y-2">
+        <h2 class="text-2xl font-extrabold text-sbia-navy">Media Sosial</h2>
+        <div class="flex flex-wrap gap-2 pt-1">
+          <a href="https://www.youtube.com" target="_blank" class="px-3.5 py-2 rounded-lg bg-red-600 text-white text-xs font-bold">YouTube</a>
+          <a href="https://www.instagram.com" target="_blank" class="px-3.5 py-2 rounded-lg bg-pink-600 text-white text-xs font-bold">Instagram</a>
+          <a href="https://www.facebook.com" target="_blank" class="px-3.5 py-2 rounded-lg bg-blue-600 text-white text-xs font-bold">Facebook</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. NASIHAT -->
+  <section id="nasihat" class="py-14 px-4 bg-amber-50 border-b">
+    <div class="max-w-4xl mx-auto text-center space-y-3">
+      <h2 class="text-2xl font-extrabold text-sbia-navy">Nasihat</h2>
+      <p class="font-arabic text-2xl sm:text-3xl text-sbia-navy" dir="rtl">مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ</p>
+      <p class="text-sm sm:text-base text-slate-700 italic">"Barang siapa menempuh suatu jalan untuk menuntut ilmu, maka Allah mudahkan baginya jalan menuju surga." (HR. Muslim)</p>
+    </div>
+  </section>
+
+  <!-- 9. MUROJAAH ILMU -->
+  <section id="murojaah" class="py-14 px-4 bg-sbia-navy text-white">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-extrabold mb-2">Murojaah Ilmu</h2>
+      <p class="text-slate-300 text-sm mb-6">Portal evaluasi Nahwu & Shorof Kitab Mukhtasor untuk santri SBIA.</p>
+      <div id="murojaah-cards" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+    </div>
+  </section>
+
+  <footer class="bg-slate-900 text-slate-400 text-xs py-6 text-center">
+    Saung Belajar Imam Ahmad (sbia.or.id) — Mengenal Agama dan Rabb Nya
+  </footer>
+
+  <!-- MODAL ADMIN -->
+  <div id="admin-modal" class="fixed inset-0 z-50 hidden bg-black/70 flex items-center justify-center p-4">
+    <div class="bg-white rounded-xl max-w-lg w-full p-6 space-y-4">
+      <div class="flex items-center justify-between border-b pb-2">
+        <h3 class="font-bold text-sbia-navy">Panel Admin SBIA</h3>
+        <button onclick="closeAdminModal()" class="text-xs font-bold text-slate-500">Tutup</button>
+      </div>
+
+      <div id="admin-login">
+        <input id="adm-user" type="text" placeholder="Username (Santri_Senior)" class="w-full mb-2 px-3 py-2 rounded border text-sm" />
+        <input id="adm-pass" type="password" placeholder="Password" class="w-full mb-3 px-3 py-2 rounded border text-sm" />
+        <button onclick="masukAdmin()" class="w-full py-2 rounded bg-sbia-navy text-white text-sm font-bold">Login</button>
+      </div>
+
+      <div id="admin-panel" class="hidden space-y-3 text-xs">
+        <div>
+          <label class="font-bold block">Email</label>
+          <input id="adm-email" type="email" class="w-full mt-1 px-3 py-1.5 rounded border" />
+        </div>
+        <div>
+          <label class="font-bold block">WhatsApp (628...)</label>
+          <input id="adm-wa" type="text" class="w-full mt-1 px-3 py-1.5 rounded border" />
+        </div>
+        <div>
+          <label class="font-bold block">Alamat & Link Google Maps</label>
+          <input id="adm-alamat" type="text" placeholder="Alamat" class="w-full mt-1 mb-1.5 px-3 py-1.5 rounded border" />
+          <input id="adm-maps" type="url" placeholder="https://maps.google.com/..." class="w-full px-3 py-1.5 rounded border" />
+        </div>
+        <div id="adm-murojaah-inputs" class="space-y-2"></div>
+        <div class="flex gap-2 pt-2">
+          <button onclick="simpanAdmin()" class="px-4 py-2 rounded bg-sbia-navy text-white font-bold">Terapkan</button>
+          <button onclick="unduhHTML()" class="px-4 py-2 rounded bg-emerald-600 text-white font-bold">Download index.html</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script id="sbia-config">
+    let SBIA_CONFIG = {
+      siteName: "Saung Belajar Imam Ahmad",
+      tagline: "Mengenal Agama dan Rabb Nya",
+      email: "saungbelajarimamahmad@gmail.com",
+      wa: "628138341293",
+      alamat: "Saung Belajar Imam Ahmad (SBIA)",
+      maps: "https://maps.google.com/?q=Saung+Belajar+Imam+Ahmad",
+      murojaah: [
+        { judul: "Murojaah Nahwu Level 1", ket: "Kitab Mukhtasor", url: "https://script.google.com/macros/s/AKfycbx-nahwu-1/exec" },
+        { judul: "Murojaah Nahwu Level 2", ket: "Kitab Mukhtasor", url: "https://script.google.com/macros/s/AKfycbx-nahwu-2/exec" },
+        { judul: "Murojaah Shorof Level 1", ket: "Kitab Mukhtasor", url: "https://script.google.com/macros/s/AKfycbx-shorof-1/exec" },
+        { judul: "Murojaah Shorof Level 2", ket: "Kitab Mukhtasor", url: "https://script.google.com/macros/s/AKfycbx-shorof-2/exec" }
+      ]
+    };
+
+    function renderHalaman() {
+      document.getElementById('ui-site-name').textContent = SBIA_CONFIG.siteName;
+      document.getElementById('ui-tagline').textContent = SBIA_CONFIG.tagline;
+      document.getElementById('hero-title').textContent = SBIA_CONFIG.siteName;
+      document.getElementById('hero-tagline').textContent = `"${SBIA_CONFIG.tagline}"`;
+      document.getElementById('ui-email').textContent = SBIA_CONFIG.email;
+      const waTampil = SBIA_CONFIG.wa.startsWith('62') ? '0' + SBIA_CONFIG.wa.slice(2) : SBIA_CONFIG.wa;
+      const waEl = document.getElementById('ui-wa-link');
+      waEl.textContent = waTampil;
+      waEl.href = `https://wa.me/${SBIA_CONFIG.wa}`;
+      document.getElementById('ui-alamat').textContent = SBIA_CONFIG.alamat;
+      document.getElementById('ui-maps-link').href = SBIA_CONFIG.maps;
+
+      document.getElementById('murojaah-cards').innerHTML = SBIA_CONFIG.murojaah.map(item => `
+        <div class="bg-white/10 border border-white/15 rounded-xl p-4 flex flex-col justify-between">
+          <div>
+            <div class="font-bold text-sm text-white">${item.judul}</div>
+            <div class="text-xs text-amber-300 mt-0.5">${item.ket}</div>
+          </div>
+          <a href="${item.url}" target="_blank" class="mt-4 inline-block text-center py-2 px-3 rounded-lg bg-amber-500 hover:bg-amber-400 text-sbia-navy font-bold text-xs">
+            Buka Murojaah
+          </a>
+        </div>
+      `).join('');
+    }
+
+    function kirimPSB(e) {
+      e.preventDefault();
+      const nama = document.getElementById('psb-nama').value;
+      const usia = document.getElementById('psb-usia').value;
+      const kelas = document.getElementById('psb-kelas').value;
+      const teks = `Assalamu'alaikum Admin SBIA, saya ingin mendaftar santri baru:\nNama: ${nama}\nUsia/Kelas: ${usia}\nProgram: ${kelas}`;
+      window.open(`https://wa.me/${SBIA_CONFIG.wa}?text=${encodeURIComponent(teks)}`, '_blank');
+    }
+
+    function openAdminModal() { document.getElementById('admin-modal').classList.remove('hidden'); }
+    function closeAdminModal() { document.getElementById('admin-modal').classList.add('hidden'); }
+
+    function masukAdmin() {
+      const u = document.getElementById('adm-user').value.trim();
+      const p = document.getElementById('adm-pass').value.trim();
+      if (u === 'Santri_Senior' && p) {
+        document.getElementById('admin-login').classList.add('hidden');
+        document.getElementById('admin-panel').classList.remove('hidden');
+        document.getElementById('adm-email').value = SBIA_CONFIG.email;
+        document.getElementById('adm-wa').value = SBIA_CONFIG.wa;
+        document.getElementById('adm-alamat').value = SBIA_CONFIG.alamat;
+        document.getElementById('adm-maps').value = SBIA_CONFIG.maps;
+        document.getElementById('adm-murojaah-inputs').innerHTML = SBIA_CONFIG.murojaah.map((m, i) => `
+          <div class="p-2 bg-slate-50 rounded border space-y-1">
+            <input id="adm-m-judul-${i}" type="text" value="${m.judul}" class="w-full px-2 py-1 rounded border font-bold" />
+            <input id="adm-m-url-${i}" type="url" value="${m.url}" class="w-full px-2 py-1 rounded border text-blue-700" />
+          </div>
+        `).join('');
+      } else {
+        alert('Gunakan username Santri_Senior dan isi password.');
+      }
+    }
+
+    function simpanAdmin() {
+      SBIA_CONFIG.email = document.getElementById('adm-email').value.trim();
+      SBIA_CONFIG.wa = document.getElementById('adm-wa').value.trim();
+      SBIA_CONFIG.alamat = document.getElementById('adm-alamat').value.trim();
+      SBIA_CONFIG.maps = document.getElementById('adm-maps').value.trim();
+      SBIA_CONFIG.murojaah.forEach((m, i) => {
+        m.judul = document.getElementById(`adm-m-judul-${i}`).value.trim();
+        m.url = document.getElementById(`adm-m-url-${i}`).value.trim();
+      });
+      renderHalaman();
+      alert('Perubahan diterapkan di halaman ini. Klik Download index.html untuk menyimpan ke file.');
+    }
+
+    function unduhHTML() {
+      const clone = document.documentElement.cloneNode(true);
+      const cfgScript = clone.querySelector('#sbia-config');
+      if (cfgScript) {
+        cfgScript.textContent = cfgScript.textContent.replace(
+          /let SBIA_CONFIG = \{[\s\S]*?\};/,
+          `let SBIA_CONFIG = ${JSON.stringify(SBIA_CONFIG, null, 2)};`
+        );
+      }
+      const blob = new Blob(["<!DOCTYPE html>\n" + clone.outerHTML], { type: 'text/html' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'index.html';
+      a.click();
+    }
+
+    renderHalaman();
+  </script>
+</body>
+</html>
